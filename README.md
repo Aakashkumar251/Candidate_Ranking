@@ -107,6 +107,13 @@ AI-Candidate-Ranking-System
 ```
 
 ---
+    
+## Dataset
+
+The original dataset used for the hackathon is proprietary and is not included in this repository.
+
+A small sample dataset is provided for demonstration purposes.
+
 
 ## Future Improvements
 
